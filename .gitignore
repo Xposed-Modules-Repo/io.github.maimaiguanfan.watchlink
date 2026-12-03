@@ -1,0 +1,19 @@
+# Publish APKs as GitHub Release assets.
+*.apk
+*.aab
+*.apks
+
+# Local Android build output and signing material.
+.gradle/
+build/
+local.properties
+keystore.properties
+*.jks
+*.keystore
+
+# Local editor and OS files.
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
