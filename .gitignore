@@ -17,3 +17,7 @@ keystore.properties
 *.iml
 .DS_Store
 Thumbs.db
+
+# Local release automation checks.
+__pycache__/
+*.pyc
