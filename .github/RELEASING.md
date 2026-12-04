@@ -29,6 +29,8 @@ git push -u origin master
 
 工作流：[Sync WatchLink releases](https://github.com/Xposed-Modules-Repo/io.github.maimaiguanfan.watchlink/actions/workflows/sync-releases.yml)。
 
+启用前提：在仓库 **Settings → Actions → General** 中允许 GitHub Actions，并允许官方 `actions/checkout` 工作流依赖。如果 Actions 页面返回 404、推送工作流后也没有运行记录，请先检查此设置；若组织策略锁定了该选项，需要 Xposed-Modules-Repo 组织管理员启用。仅推送工作流文件不代表云端已经运行成功。
+
 - 来源：`maimaiguanfan/WatchLink`。在源码仓库发布 Release 并上传正式 APK 后，本仓库每小时第 7、22、37、52 分钟（UTC）自动检查一次，约每 15 分钟一次。GitHub 调度可能延后，不保证即时同步。
 - 首次安装从源码仓库的 `0.76.4`（发布于 `2026-12-04T02:01:24Z`）开始检查，包含此后发布的版本；已手动上传且附件校验值一致的版本会跳过。更早的历史版本不会自动补发。
 - 同步更新日志、所有手动上传的 Release 附件，以及预发布状态。GitHub 自动生成的源码归档不复制；README 与 SUMMARY 独立维护。
